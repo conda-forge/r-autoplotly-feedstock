@@ -3,7 +3,7 @@
 
 package:
   name: r-autoplotly
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 99b531cb2887acd735528e01e0cc8f8f15697628e2332ff0de81398233f18460
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
